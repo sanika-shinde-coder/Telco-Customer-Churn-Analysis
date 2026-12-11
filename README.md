@@ -114,6 +114,3 @@ This analysis helps identify customer groups that are more likely to leave the c
 ### Customer Tenure Distribution
 ![Customer Tenure](Distribution%20of%20Customer%20Tenure.png)
 
-###Monthly Charges By Customer Churn Status
-![Uploading Monthly Charges By Customer Churn Status.png…]()
-
