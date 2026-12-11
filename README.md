@@ -1,9 +1,11 @@
 Telco Customer Churn Analysis
 
-Project Overview
+Project Overview:
+
 This project focuses on analysing customer churn in a telecommunications company using Python. The goal is to understand customer behaviour, identify patterns associated with customer churn, and discover factors that may influence customer retention.
 
-Objectives
+Objectives:
+
 1.Analyse customer churn and retention rates.
 2.Explore customer demographics and service usage.
 3.Understand the relationship between contract types and churn.
@@ -12,6 +14,7 @@ Objectives
 6.Identify useful business insights from the data.
 
 Tools and Technologies:
+
 Python
 Pandas
 NumPy
@@ -19,9 +22,11 @@ Matplotlib
 Seaborn
 
 Jupyter Notebook
+
 The project uses the IBM Telco Customer Churn dataset, which contains customer information, subscribed services, account details, and churn status.
 
 Project Workflow:
+
 Data Loading
 Data Understanding
 Data Cleaning and Preprocessing
@@ -30,6 +35,7 @@ Data Visualization
 Business Insights and Conclusions
 
 Key Analysis:
+
 1.Customer Churn Distribution
 2.Customer Distribution by Payment Method
 3.Churned Customers by Payment Method
@@ -40,11 +46,12 @@ Key Analysis:
 8.Monthly Charges by Churn Status
 
 Key Insights:
+
 1.Month-to-month contract customers show a higher churn rate than customers with longer contracts.
 2.Customers with two-year contracts show a comparatively lower churn rate.
 3.Monthly charges and customer tenure are useful factors to explore when understanding churn behaviour.
 
-Repository Structure
+Repository Structure:
 
 Telco-Customer-Churn-Analysis/
 │
@@ -55,4 +62,5 @@ Telco-Customer-Churn-Analysis/
 └── requirements.txt
 
 Conclusion:
+
 This analysis helps identify customer groups that are more likely to leave the company. The findings can help a telecommunications business understand churn patterns and develop strategies to improve customer retention.
