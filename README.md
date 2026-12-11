@@ -102,3 +102,18 @@ Telco-Customer-Churn-Analysis/
 Conclusion:
 
 This analysis helps identify customer groups that are more likely to leave the company. The findings can help a telecommunications business understand churn patterns and develop strategies to improve customer retention.
+
+## Visualizations
+
+### Customer Churn Distribution
+![Churn Distribution](Customer%20Churn%20Distribution.png)
+
+### Churn Rate by Contract
+![Contract Churn](Churn%20Rate%20by%20Contract.png)
+
+### Customer Tenure Distribution
+![Customer Tenure](Distribution%20of%20Customer%20Tenure.png)
+
+###Monthly Charges By Customer Churn Status
+![Uploading Monthly Charges By Customer Churn Status.png…]()
+
